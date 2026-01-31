@@ -1,0 +1,16 @@
+services:
+  api:
+    build:
+      context: .
+      target: dev
+    ports:
+      - "5106:5106"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - DatabasePath=/app/data/todos.db
+    volumes:
+      - ./:/src
+      - todo_data:/app/data
+
+volumes:
+  todo_data:

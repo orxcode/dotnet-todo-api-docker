@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/src/">
+    <Project Path="src/NtierDemo.Api/NtierDemo.Api.csproj" />
+    <Project Path="src/NtierDemo.Application/NtierDemo.Application.csproj" />
+    <Project Path="src/NtierDemo.Domain/NtierDemo.Domain.csproj" />
+    <Project Path="src/NtierDemo.Infrastructure/NtierDemo.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
